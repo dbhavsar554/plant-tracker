@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Yogini's Plant Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-flex">
+      <div class="header-title-box">
+        <h1>Yogini's Plant Tracker </h1>
+      </div>
+      <img class="header-img" src="https://e0.pxfuel.com/wallpapers/619/159/desktop-wallpaper-minimalist-plant-laptop-page-1-white-minimalist-plant.jpg" alt="Minimalist Plant" />
+    </div>
+    <p class="header-subtitle">Track your plants and watering schedule</p>
+  </header>
+  <section id="image-gallery">
+    <div class="gallery-box">
+      <h2>Plant Gallery</h2>
+      <div class="gallery">
+        <img src="https://via.placeholder.com/150?text=Plant+1" alt="Plant 1" />
+        <img src="https://via.placeholder.com/150?text=Plant+2" alt="Plant 2" />
+        <img src="https://via.placeholder.com/150?text=Plant+3" alt="Plant 3" />
+      </div>
+    </div>
+  </section>
+  <main>
+    <section id="add-plant-section">
+      <h2>Add a Plant</h2>
+      <form id="plant-form">
+  <input type="text" id="plant-name" placeholder="Plant Name" required>
+  <input type="text" id="plant-type" placeholder="Type (e.g., Succulent)" required>
+  <input type="number" id="water-interval" placeholder="Water every (days)" min="1" required>
+  <input type="file" id="plant-image" accept=".jpeg,.jpg,.png">
+  <button type="submit">Add Plant</button>
+      </form>
+    </section>
+    <section id="plants-list-section">
+      <h2>Your Plants</h2>
+      <div id="plants-list"></div>
+    </section>
+  </main>
+  <button id="back-to-top">Back to Top</button>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+/* Header flex layout for image and title */
+.header-flex {
+  display: flex;
+  align-items: stretch;
+  gap: 2rem;
+  justify-content: space-between;
+  width: 100%;
+}
+.header-img {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+  max-height: none;
+  max-width: none;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(20,83,45,0.10);
+}
+.header-subtitle {
+  text-align: left;
+  display: block;
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 0.5rem;
+}
+/* Back to Top button styles */
+#back-to-top {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  background: #14532d;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  font-family: 'Segoe UI', 'Montserrat', 'Arial', sans-serif;
+  box-shadow: 0 2px 8px rgba(20,83,45,0.12);
+  cursor: pointer;
+  z-index: 1000;
+  transition: background 0.2s;
+}
+#back-to-top:hover {
+  background: #1e7c4a;
+}
+/* Dark green outline for Add a Plant box */
+#add-plant-section {
+  background: #fff;
+  border-radius: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  border: 3px solid #14532d;
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Modern round white box around header title */
+.header-title-box {
+  background: #fff;
+  border-radius: 40px;
+  box-shadow: 0 4px 16px rgba(60,60,60,0.10);
+  padding: 1.2rem 2.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+.header-title-box h1 {
+  margin: 0;
+  font-family: 'Segoe UI', 'Montserrat', 'Arial', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2e7d32;
+  text-align: left;
+  letter-spacing: 1px;
+}
+/* Modern style for plant gallery title */
+.gallery-box h2 {
+  font-family: 'Segoe UI', 'Montserrat', 'Arial', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #222;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  text-shadow: none;
+}
+/* White box behind plant gallery images and title */
+/* White box around only gallery images and title */
+.gallery-box {
+  background: #fff;
+  border-radius: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  border: 3px solid #14532d;
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 500px;
+}
+body {
+  font-family: 'Times New Roman', Times, serif, serif;
+  background: url('https://wallpapers.com/images/hd/cute-aesthetic-plant-aozi19bid9hgsfgj.jpg') repeat;
+  background-size: 480px 480px;
+  color: #444;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #d0f7c8;
+  color: #3c6249;
+  padding: 0;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 0;
+}
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  padding: 2rem;
+}
+section {
+  margin-bottom: 2rem;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+form input {
+  flex: 1 1 150px;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+form button {
+  background: #3e865e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+form button:hover {
+  background: #1c7c54;
+}
+#plants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.plant-card {
+  background: #eef6f7;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(60,60,60,0.03);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.plant-info {
+  flex: 1;
+}
+.water-btn {
+  background: #f7c59f;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.water-btn:active {
+  background: #f2992e;
+}
+.delete-btn {
+  background: #f76c6c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+.delete-btn:active {
+  background: #d90429;
+}
+.gallery {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.plant-image {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: block;
+}
+.gallery img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: block;
+}
+#image-gallery h2 {
+  text-align: center;
+}
+.edit-btn {
+  background: #f7e59f;
+  color: #444;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+.edit-btn:active {
+  background: #f2c94c;
+}
+.edit-plant-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+.edit-plant-form label {
+  font-weight: 500;
+}
+.edit-plant-form input[type="text"],
+.edit-plant-form input[type="number"] {
+  padding: 0.4rem;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+.edit-plant-form button {
+  background: #3e865e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+.edit-plant-form button#cancel-edit {
+  background: #f76c6c;
+  margin-right: 0;
+}
+
+header {
+  background: #d0f7c8;
+  color: #3c6249;
+  padding: 1.2rem 1rem;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 120px;
+}
+
+.header-flex {
+  display: contents;
+}
+
+.header-title-box {
+  background: #fff;
+  border-radius: 40px;
+  box-shadow: 0 4px 16px rgba(60,60,60,0.10);
+  padding: 1.2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  margin-bottom: 0;
+}
+
+.header-img {
+  width: auto;
+  height: auto;
+  max-width: 200px;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 32px;
+}
